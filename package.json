@@ -1,0 +1,33 @@
+{
+  "name": "reaction-lights",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-transform-types modes.test.cjs && node trainer.test.cjs"
+  },
+  "dependencies": {
+    "expo": "~56.0.24",
+    "expo-dev-client": "~56.0.28",
+    "expo-file-system": "~56.0.11",
+    "expo-keep-awake": "~56.0.3",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-ble-plx": "3.5.1",
+    "react-native-safe-area-context": "~5.7.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "license": "MIT",
+  "author": "xkoziar",
+  "description": "Train reaction speed with Bluetooth lights and track progress on your phone."
+}

@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Reaction Lights",
+    "slug": "reaction-lights",
+    "version": "0.1.0",
+    "scheme": "reactionlights",
+    "icon": "./assets/icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "cz.reactionlights.trainer"
+    },
+    "android": {
+      "package": "cz.reactionlights.trainer"
+    },
+    "plugins": [
+      ["react-native-ble-plx", {
+        "bluetoothAlwaysPermission": "Reaction Lights uses Bluetooth to connect to training lights and record hits.",
+        "neverForLocation": true
+      }]
+    ]
+  }
+}
+
+
+
