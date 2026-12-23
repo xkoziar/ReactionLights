@@ -39,6 +39,3 @@ export class Targets {
     if (this.mode !== 'shuffle' && this.mode !== 'sequence') this.remaining = [];
   }
 }
-
-
-

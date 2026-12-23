@@ -471,10 +471,3 @@ function Statistics({name,data:d,single=false,en}:{name:string;data:Stats;single
     {!!d.battles && !single && <Text style={styles.secondary}>{t('Výhry')} {d.wins} · {t('Remízy')} {d.draws} · {t('Prohry')} {d.battles-d.wins-d.draws}</Text>}
   </View>;
 }
-
-
-
-
-
-
-

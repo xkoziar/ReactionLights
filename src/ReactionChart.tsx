@@ -95,5 +95,3 @@ const s=StyleSheet.create({
   rule:{position:'absolute',height:1,left:0,right:0,backgroundColor:'#DFE6E7'},
   dot:{width:10,height:10,borderRadius:5,borderColor:teal,borderWidth:2},
 });
-
-

@@ -29,4 +29,3 @@ export function saveLibrary(data: Library) {
   slot(next).write(JSON.stringify({revision:next,data}));
   revision = next;
 }
-

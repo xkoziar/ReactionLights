@@ -162,8 +162,3 @@ console.log('profiles, history, translations OK');
     } finally {t.dispose()}
   }
 })();
-
-
-
-
-

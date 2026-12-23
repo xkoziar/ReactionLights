@@ -688,7 +688,3 @@ export class Trainer {
     void this.ble.destroy().catch(() => undefined);
   }
 }
-
-
-
-
