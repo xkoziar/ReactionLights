@@ -1,0 +1,49 @@
+name: iOS IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "App.tsx"
+      - "index.ts"
+      - "app.json"
+      - "package*.json"
+      - "tsconfig.json"
+      - "assets/**"
+      - "src/**"
+      - "modules/**"
+      - "scripts/build-ios.sh"
+      - ".github/workflows/ios.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ipa:
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      CI: "1"
+      EXPO_NO_TELEMETRY: "1"
+      DEVELOPER_DIR: /Applications/Xcode_26.5.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Build and verify unsigned iPhone app
+        run: bash scripts/build-ios.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/ReactionLights-unsigned.ipa
+          archive: false
+          if-no-files-found: error
+          retention-days: 14
