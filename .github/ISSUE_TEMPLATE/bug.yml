@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem with the app or lights.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Remove names, Bluetooth addresses and private logs. Report security issues privately.
+  - type: input
+    id: environment
+    attributes:
+      label: App version, phone model and OS version
+    validations:
+      required: true
+  - type: input
+    id: lights
+    attributes:
+      label: Light model, count, sensor and game
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

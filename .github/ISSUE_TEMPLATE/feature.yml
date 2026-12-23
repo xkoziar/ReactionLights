@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest a game or an improvement.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What training problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would it work?
+      description: Include any required lights, colors, players or timing rules.
+    validations:
+      required: true
